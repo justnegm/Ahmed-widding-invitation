@@ -96,7 +96,7 @@ export const wedding = {
   music: { src: "/audio/song.mp3", enabled: true },
   seo: {
     title: "دعوة زفاف أحمد و إنجي",
-    description: "يسعدنا حضوركم",
+    description: "يسعدنا دعوتكم لحضور حفل زفاف أحمد و إنجي — الأربعاء 9 ديسمبر 2026، من 3:30 عصرًا حتى 6:00 مساءً، قاعة نايل فلوري Nile Flori، كورنيش المعادي 🤍",
     // Leave "" to use the auto-generated card (src/app/opengraph-image.tsx).
     // To use your own photo: put a 1200x630 file in /public (e.g. /og.jpg) and set "/og.jpg".
     ogImage: "",
