@@ -56,10 +56,10 @@ export const wedding = {
     : "http://localhost:3000",
   groom: { ar: "أحمد", en: "Ahmed" },
   bride: { ar: "إنجي", en: "Engy" },
-  dateISO: "2026-12-09T15:30:00+02:00", // Africa/Cairo
+  dateISO: "2026-12-09T15:00:00+02:00", // Africa/Cairo
   endISO: "2026-12-09T18:00:00+02:00",
   dateDisplayAr: "الأربعاء ⁦9 / 12 / 2026⁩",
-  timeDisplayAr: "من 3:30 عصرًا حتى 6:00 مساءً",
+  timeDisplayAr: "من 3:00 عصرًا حتى 6:00 مساءً",
   heroImage: "/images/hero-swans.webp",
   verseFrameImage: "/images/talk.webp",
   opening: {
@@ -94,7 +94,7 @@ export const wedding = {
   music: { src: "/audio/song.mp3", enabled: true },
   seo: {
     title: "دعوة زفاف أحمد و إنجي",
-    description: "يسعدنا دعوتكم لحضور حفل زفاف أحمد و إنجي — الأربعاء 9 ديسمبر 2026، من 3:30 عصرًا حتى 6:00 مساءً، قاعة نايل فلوري Nile Flori، كورنيش المعادي 🤍",
+    description: "يسعدنا دعوتكم لحضور حفل زفاف أحمد و إنجي — الأربعاء 9 ديسمبر 2026، من 3:00 عصرًا حتى 6:00 مساءً، قاعة نايل فلوري Nile Flori، كورنيش المعادي 🤍",
     // Leave "" to use the auto-generated card (src/app/opengraph-image.tsx).
     // To use your own photo: put a 1200x630 file in /public (e.g. /og.jpg) and set "/og.jpg".
     ogImage: "",
