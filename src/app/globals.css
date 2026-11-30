@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+html { -webkit-tap-highlight-color: transparent; scroll-behavior: smooth; }
+
+body {
+  background-color: #FBF7F0;
+  color: #3A3128;
+  /* subtle paper grain (inline SVG noise) */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .28 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+body.scroll-locked { overflow: hidden; touch-action: none; }
+
+.latin-caps { font-family: var(--font-cormorant), serif; text-transform: uppercase; letter-spacing: 0.28em; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
+/* falling leaves */
+.leaf {
+  position: absolute;
+  top: -40px;
+  opacity: 0.85;
+  background: var(--leaf);
+  border-radius: 80% 0 80% 0;
+  animation-name: leaf-fall, leaf-sway;
+  animation-timing-function: linear, ease-in-out;
+  animation-iteration-count: infinite, infinite;
+  animation-direction: normal, alternate;
+  animation-fill-mode: backwards;
+}
+@keyframes leaf-fall {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  100% { transform: translate3d(0, 110vh, 0) rotate(540deg); }
+}
+@keyframes leaf-sway {
+  from { margin-left: -24px; }
+  to { margin-left: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .leaves { display: none; }
+}
+
+/* hide scrollbar (page still scrolls) */
+html { scrollbar-width: none; -ms-overflow-style: none; }
+html::-webkit-scrollbar { display: none; }
+
+/* flying birds (drift right → left, gentle bob, flapping wings) */
+.bird {
+  position: absolute;
+  right: -40px;
+  opacity: 0.75;
+  animation-name: bird-fly;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-fill-mode: backwards;
+}
+.bird-wings {
+  display: block;
+  transform-origin: 50% 70%;
+  animation: bird-flap ease-in-out infinite alternate;
+}
+@keyframes bird-fly {
+  0% { transform: translate3d(0, 0, 0); }
+  25% { transform: translate3d(-30vw, -14px, 0); }
+  50% { transform: translate3d(-60vw, 6px, 0); }
+  75% { transform: translate3d(-90vw, -10px, 0); }
+  100% { transform: translate3d(calc(-100vw - 80px), 0, 0); }
+}
+@keyframes bird-flap {
+  from { transform: scaleY(1); }
+  to { transform: scaleY(-0.35); }
+}
