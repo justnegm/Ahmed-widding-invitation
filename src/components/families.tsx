@@ -12,7 +12,6 @@ export function Families() {
   return (
     <Section id="families">
       <h2 className="font-naskh text-3xl font-bold text-ink">{families.title}</h2>
-      <p className="mt-3 font-naskh text-lg font-bold italic text-gold-text">{families.subtitle}</p>
 
       {/* heart medallion with two branches reaching down to the cards */}
       <div className="relative mx-auto mt-8 h-28 w-48" aria-hidden="true">

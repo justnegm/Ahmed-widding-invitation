@@ -12,7 +12,6 @@ export type WeddingConfig = {
   welcome: { eyebrow: string; title: string; paragraphs: readonly string[] };
   families: {
     title: string;
-    subtitle: string;
     groomFather: string;
     brideFather: string;
     note: string;
@@ -80,7 +79,6 @@ export const wedding = {
   },
   families: {
     title: "بمباركة أهلهما الكرام",
-    subtitle: "عائلات عبد الوهاب وعائلات عيد",
     groomFather: "نادي عبد الوهاب",
     brideFather: "وائل عيد",
     note: "بقلوب مفعمة بالفرح والامتنان، يتشرف الأهل بدعوتكم للمشاركة في هذه الليلة المباركة",
