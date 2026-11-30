@@ -90,7 +90,7 @@ export const wedding = {
     embedUrl: "https://www.google.com/maps?q=Nile+Flori,+17+Nile+Corniche,+Maadi,+Cairo&output=embed&hl=ar",
     image: "/images/place.webp",
   },
-  photos: ["/images/couple-3.webp"],
+  photos: ["/images/couple.webp"],
   music: { src: "/audio/song.mp3", enabled: true },
   seo: {
     title: "دعوة زفاف أحمد و إنجي",
